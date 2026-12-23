@@ -1,0 +1,6 @@
+url: https://github.com/tianjianping/dsh-workspace-sync
+name: tianjianping/dsh-workspace-sync
+category: git
+description:
+  en: Sync repositories from multiple Gitea and GitHub accounts and servers with local DSH workspaces, and commit all local changes in one click.
+  zh: 将多个 Gitea 与 GitHub 账号和服务器上的仓库同步到本地 DSH 工作区，并支持一键提交全部本地更改。
